@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Dark/Light Theme Toggle - Pure Vanilla JavaScript">
+    <title>Theme Toggle Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ana Container -->
+    <main class="container">
+        <!-- Tema Kartı -->
+        <article class="theme-card">
+            <!-- Kart Başlığı ve Toggle -->
+            <header class="card-header">
+                <h1 class="card-title">Theme Switcher</h1>
+                
+                <!-- Toggle Switch -->
+                <div class="theme-toggle">
+                    <button 
+                        id="themeToggle" 
+                        class="toggle-btn" 
+                        aria-label="Toggle theme"
+                        title="Switch theme">
+                        <!-- Güneş İkonu (Light Mode) -->
+                        <svg class="icon sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"/>
+                            <line x1="12" y1="1" x2="12" y2="3"/>
+                            <line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/>
+                            <line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                        
+                        <!-- Ay İkonu (Dark Mode) -->
+                        <svg class="icon moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Kart İçeriği -->
+            <section class="card-content">
+                <h2 class="content-title">Modern Theme Management</h2>
+                <p class="content-description">
+                    Bu proje, saf HTML, CSS ve Vanilla JavaScript kullanarak 
+                    profesyonel bir tema yönetim sistemi sunar.
+                </p>
+
+                <!-- Özellikler Listesi -->
+                <ul class="features-list">
+                    <li class="feature-item">
+                        <span class="feature-icon">✨</span>
+                        <span class="feature-text">CSS Variables ile tema yönetimi</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">💾</span>
+                        <span class="feature-text">LocalStorage ile kalıcı tercih</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">🎨</span>
+                        <span class="feature-text">Smooth transitions ve animasyonlar</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">🌓</span>
+                        <span class="feature-text">Otomatik sistem tercihi algılama</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">📱</span>
+                        <span class="feature-text">Tam responsive tasarım</span>
+                    </li>
+                </ul>
+
+                <!-- İstatistikler -->
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">Dependencies</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">Vanilla JS</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">A11y</span>
+                        <span class="stat-label">Accessible</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Kart Footer -->
+            <footer class="card-footer">
+                <p class="footer-text">
+                    Created with ❤️ using Pure Vanilla JavaScript
+                </p>
+            </footer>
+        </article>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
